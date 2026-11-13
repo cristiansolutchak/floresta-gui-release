@@ -1,0 +1,17 @@
+{
+  "artifact": "florestad-v0.9.0-master-3a479935-macos-x64",
+  "os": "macos",
+  "arch": "x64",
+  "rustTarget": "x86_64-apple-darwin",
+  "version": "0.9.0",
+  "upstreamTag": "v0.9.0",
+  "upstreamRef": "master@3a47993595d1d865fb6bea6bce5e9818b5a6bd7e",
+  "upstreamCommit": "3a47993595d1d865fb6bea6bce5e9818b5a6bd7e",
+  "tagSigner": "2C8E0F836FD7DBBBB9E9B2EF89964EC3AB22B2E3",
+  "sourceTarSha256": "cbca23dcfb1d3e8d36e8b3b599bf0eb895ccf5eaa4fe9ed9fa68210da482deca",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "minOs": "11.0",
+  "sha256": "7e21d6e4c11c2f91ab76af765030de05c97dd0d31ea9c51df162355b7fd4eab0",
+  "size": 14570220,
+  "builtAt": "2026-11-13T22:20:54Z"
+}
