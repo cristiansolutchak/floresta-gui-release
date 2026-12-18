@@ -1,0 +1,54 @@
+{
+  "type": "floresta-gui/release-manifest",
+  "schema": 2,
+  "serial": 2026121801,
+  "issued": "2026-12-18T22:06:22Z",
+  "expires": "2027-06-16T22:06:22Z",
+  "version": "0.10.0",
+  "upstreamTag": "v0.10.0",
+  "upstreamCommit": "cff054c5d5eca0d703198ca5f3007c9edc7af664",
+  "upstreamRef": "v0.10.0",
+  "minAppVersion": "0.0.1-rc.1",
+  "artifacts": [
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "url": "florestad-v0.10.0-linux-arm64",
+      "sha256": "2a5ca42f0f364f1d8d8fcb550295f45a48937cc15b1872dfa04bb207335f3cff",
+      "size": 14638208,
+      "minOs": "glibc 2.34"
+    },
+    {
+      "os": "linux",
+      "arch": "x64",
+      "url": "florestad-v0.10.0-linux-x64",
+      "sha256": "27dd7092a5ec67875f75c47caa4786499bbb560ed0e469f6a097200f769f9092",
+      "size": 17403440,
+      "minOs": "glibc 2.34"
+    },
+    {
+      "os": "macos",
+      "arch": "arm64",
+      "url": "florestad-v0.10.0-macos-arm64",
+      "sha256": "d4f73addeb11d201b242c99f40d7a7f618a67c7c8c3a9fdcc38aa2e85f08958b",
+      "size": 12518224,
+      "minOs": "11.0"
+    },
+    {
+      "os": "macos",
+      "arch": "x64",
+      "url": "florestad-v0.10.0-macos-x64",
+      "sha256": "c77f09743fc8b6c9ab08b06411ddb1cf4b6700015c2e2e8d14ce20786a0696b5",
+      "size": 14598932,
+      "minOs": "11.0"
+    },
+    {
+      "os": "windows",
+      "arch": "x64",
+      "url": "florestad-v0.10.0-windows-x64.exe",
+      "sha256": "ef02869fd9ecdfdc84a57836109e3fadbc250b9fc64a846610569b225aa48ba5",
+      "size": 16535552,
+      "minOs": "10.0.10240"
+    }
+  ]
+}

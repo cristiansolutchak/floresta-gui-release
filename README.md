@@ -4,7 +4,18 @@ Signed `florestad` builds that [Floresta GUI](https://github.com/cristiansolutch
 
 Nothing in this repository is a fork or a modified Floresta: every binary is an upstream commit, built unchanged.
 
+## Two channels
+
+| Channel | Read by | Lists |
+|---|---|---|
+| `florestad/rpc-cookie/` | Floresta GUI 0.0.1-rc.1 and later | florestad **v0.10.0** for macOS arm64/x64, Linux arm64/x64 and Windows x64 |
+| `florestad/` | Floresta Desktop 0.0.1-beta | florestad master `3a47993` (reports v0.9.0) for macOS and Linux |
+
+florestad v0.10.0 requires a cookie login on its RPC interface. The beta does not send it, and it ignores the manifest's minimum app version, so v0.10.0 is never listed in `florestad/`: the beta would offer it and then lose contact with the node.
+
 ## Contents
+
+Each channel folder holds the same kinds of files:
 
 | Path | What it is |
 |---|---|
@@ -32,6 +43,17 @@ The build scripts are in the Floresta GUI repository: `tool/release/build_flores
 
 The previous release (v0.9.1, serial 2026102701) is in this repository's history.
 
+### florestad/rpc-cookie: v0.10.0
+
+- Source: the [getfloresta/Floresta](https://github.com/getfloresta/Floresta) tag `v0.10.0`, commit [`cff054c5d5eca0d703198ca5f3007c9edc7af664`](https://github.com/getfloresta/Floresta/commit/cff054c5d5eca0d703198ca5f3007c9edc7af664).
+  - The tag's PGP signature is checked against Christian Guimaraes's key (primary `FD5F4F7E945FCB150B131ADB421710D4F343B287`), who signed the release.
+- Built from a `git archive` export with `cargo build --release --locked -p florestad`, Rust 1.95.0:
+  - macOS natively (minimum macOS 11.0);
+  - Linux in Debian 12 containers (glibc 2.34 or newer), built twice with byte-identical results;
+  - Windows on GitHub's `windows-2025` runner with Visual Studio 2022 and a static C runtime (minimum Windows 10). Its imports are Windows system DLLs only.
+- The Windows build is not yet tested by installing it from the app on a real Windows computer.
+- The manifest requires Floresta GUI 0.0.1-rc.1 or later (`minAppVersion`).
+
 ## How the app checks them
 
 Floresta GUI downloads `florestad/manifest.json` and accepts it only if all of these hold:
@@ -48,9 +70,9 @@ Only then is it installed.
 To check a download yourself:
 
 ```bash
-cd florestad && shasum -a 256 -c SHA256SUMS
+cd florestad/rpc-cookie && shasum -a 256 -c SHA256SUMS
 ```
 
 ## Expiry
 
-`manifest.json` expires 180 days after signing (this one: 2027-05-12). The app refuses an expired manifest, so a new one must be signed before then, even with no new binaries.
+Each `manifest.json` expires 180 days after signing (`florestad/`: 2027-05-12; `florestad/rpc-cookie/`: 2027-06-16). The app refuses an expired manifest, so a new one must be signed before then, even with no new binaries.

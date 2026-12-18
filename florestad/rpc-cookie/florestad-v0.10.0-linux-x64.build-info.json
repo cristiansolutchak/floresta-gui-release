@@ -1,0 +1,17 @@
+{
+  "artifact": "florestad-v0.10.0-linux-x64",
+  "os": "linux",
+  "arch": "x64",
+  "rustTarget": "x86_64-unknown-linux-gnu",
+  "version": "0.10.0",
+  "upstreamTag": "v0.10.0",
+  "upstreamRef": "v0.10.0",
+  "upstreamCommit": "cff054c5d5eca0d703198ca5f3007c9edc7af664",
+  "tagSigner": "FD5F4F7E945FCB150B131ADB421710D4F343B287",
+  "sourceTarSha256": "8bcb57d9a345833f4689b06557603dbb792e11f256dea3a0b344cbe163bdfb97",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "minOs": "glibc 2.34",
+  "sha256": "27dd7092a5ec67875f75c47caa4786499bbb560ed0e469f6a097200f769f9092",
+  "size": 17403440,
+  "builtAt": "2026-12-18T19:29:00Z"
+}
