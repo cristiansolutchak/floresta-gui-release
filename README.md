@@ -13,6 +13,18 @@ Nothing in this repository is a fork or a modified Floresta: every binary is an 
 
 florestad v0.10.0 requires a cookie login on its RPC interface. The beta does not send it, and it ignores the manifest's minimum app version, so v0.10.0 is never listed in `florestad/`: the beta would offer it and then lose contact with the node.
 
+## App updates: app/floresta-gui
+
+`app/floresta-gui/` holds the in-app updates of Floresta GUI itself, read by 0.0.1-rc.1 and later. It lists **0.0.1-rc.2**: the macOS `.zip` (universal) and the Linux `.tar.gz` and `.deb` (arm64 and x64), the same files as the [GitHub release](https://github.com/cristiansolutchak/floresta-gui/releases/tag/v0.0.1-rc.2). The packages sit next to the manifest because the app downloads only from the host it got the manifest from. Windows has no in-app update; Windows users download the new version from the release page.
+
+| Path | What it is |
+|---|---|
+| `app/floresta-gui/manifest.json` | The signed list of packages (Ed25519 signature over `payload.json`). |
+| `app/floresta-gui/payload.json` | The exact bytes that were signed: version, notes, and each package's URL, SHA-256 and size. |
+| `app/floresta-gui/SHA256SUMS` | Checksums of the packages. |
+
+The app offers a package only if the manifest is signed by a key in `KEYS`, has not expired, has a serial no older than one already seen, and names a newer version. It installs the package only if the size and SHA-256 match.
+
 ## Contents
 
 Each channel folder holds the same kinds of files:
@@ -75,4 +87,4 @@ cd florestad/rpc-cookie && shasum -a 256 -c SHA256SUMS
 
 ## Expiry
 
-Each `manifest.json` expires 180 days after signing (`florestad/`: 2027-05-12; `florestad/rpc-cookie/`: 2027-06-16). The app refuses an expired manifest, so a new one must be signed before then, even with no new binaries.
+Each `manifest.json` expires 180 days after signing (`florestad/`: 2027-05-12; `florestad/rpc-cookie/`: 2027-06-16; `app/floresta-gui/`: 2027-06-17). The app refuses an expired manifest, so a new one must be signed before then, even with no new binaries.

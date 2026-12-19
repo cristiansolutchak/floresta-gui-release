@@ -1,0 +1,52 @@
+{
+  "type": "floresta-gui/app-manifest",
+  "schema": 1,
+  "serial": 2026121901,
+  "issued": "2026-12-19T18:18:41Z",
+  "expires": "2027-06-17T18:18:41Z",
+  "version": "0.0.1-rc.2",
+  "notes": "Fixes a Floresta install that could hang, and the sync screens now say that closing the window stops the node.",
+  "artifacts": [
+    {
+      "os": "macos",
+      "arch": "universal",
+      "format": "macos-app-zip",
+      "url": "Floresta-0.0.1-rc.2-macos-universal-unsigned.zip",
+      "sha256": "4fe439f1dd12688d2b000492285b1835508e5220faf482add8168f2e467c9b3c",
+      "size": 21006380,
+      "minOs": "11.0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "format": "linux-tar-gz",
+      "url": "floresta-gui-0.0.1-rc.2-linux-arm64.tar.gz",
+      "sha256": "a671ce894f0b134e7d9fe9bea9ead8ccb45868b3233552b37b982d981dea363a",
+      "size": 20336375
+    },
+    {
+      "os": "linux",
+      "arch": "x64",
+      "format": "linux-tar-gz",
+      "url": "floresta-gui-0.0.1-rc.2-linux-x64.tar.gz",
+      "sha256": "bc734ba2904dd9dd1c2e3d98f0c37c8a2b96e50efcbd62cc247fccbf4607f2fb",
+      "size": 20324972
+    },
+    {
+      "os": "linux",
+      "arch": "x64",
+      "format": "linux-deb",
+      "url": "floresta-gui_0.0.1-rc.2_amd64.deb",
+      "sha256": "2747151001e621b4b36d0ca27764202b31b152afb7b5b3c9ed2d39ae35e6db32",
+      "size": 14770704
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "format": "linux-deb",
+      "url": "floresta-gui_0.0.1-rc.2_arm64.deb",
+      "sha256": "c71da4cb13da8e712e0935c93e7d3f581e57b641b8e867cd25e01ef37cb056ac",
+      "size": 14283584
+    }
+  ]
+}
